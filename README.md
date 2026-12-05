@@ -59,6 +59,10 @@ $ grep -nri SAS issues | cat --number
 
 ## 2026
 
+### 十二月
+
+- 第 60 期：[科研之痛，没有统一的参考曲线](issues/issue-60.md)
+
 ### 十一月
 
 - 第 59 期：[GPT-6系列展现蛋白质设计能力](issues/issue-59.md)
