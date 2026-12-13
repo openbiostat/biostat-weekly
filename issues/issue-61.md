@@ -16,7 +16,7 @@
 
 ## 生统研究
 
-1. [Nature Communications | 比哈尔邦的空气，悄悄分了南北——穷人和富人谁更“吃亏”](https://mp.weixin.qq.com/s/SadgJjTUQIbUwxdM6ie67g%EF%BC%9B10.1038/s41467-026-77148-1)
+1. [Nature Communications | 比哈尔邦的空气，悄悄分了南北——穷人和富人谁更“吃亏”](https://mp.weixin.qq.com/s/SadgJjTUQIbUwxdM6ie67g)
 
 ![](https://cdn.jsdelivr.net/gh/Leslie-Lu/images/images/20261213134939.png)
 
