@@ -61,6 +61,8 @@ $ grep -nri SAS issues | cat --number
 
 ### 十二月
 
+- 第 62 期：[AI时代的统计方法，到底在解决什么问题？](issues/issue-62.md)
+
 - 第 61 期：[AI“证明”黎曼猜想后，科学家和大学还剩什么？](issues/issue-61.md)
 
 - 第 60 期：[科研之痛，没有统一的参考曲线](issues/issue-60.md)
