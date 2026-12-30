@@ -61,6 +61,8 @@ $ grep -nri SAS issues | cat --number
 
 ### 十二月
 
+- 第 63 期：[概括 2026年，为什么是一个 “熬” 字？](issues/issue-63.md)
+
 - 第 62 期：[AI时代的统计方法，到底在解决什么问题？](issues/issue-62.md)
 
 - 第 61 期：[AI“证明”黎曼猜想后，科学家和大学还剩什么？](issues/issue-61.md)
